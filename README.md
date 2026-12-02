@@ -7,9 +7,9 @@
 [![RPA](https://img.shields.io/badge/RPA-Autonomous%20Validation-FF6F61.svg)](#)
 [![Dashboard](https://img.shields.io/badge/dashboard-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 
-> **Ensuring mission compliance and operational safety through autonomous robotic process automation and local intelligence.**
+> A prototype for monitoring and analysing simulated lunar-mission telemetry with public NASA data sources, local rules and anomaly-detection experiments.
 
-ARTEMIS Sentinel is an enterprise-grade AI-RPA system designed to validate simulated lunar missions. By integrating real-time telemetry ingestion, live NASA climate and space weather APIs, local Machine Learning risk engines, and robust fallback pipelines, ARTEMIS Sentinel provides flight directors with a complete verification suite for mission critical safety checks.
+ARTEMIS Sentinel explores simulated lunar-mission scenarios through telemetry ingestion, NASA climate and space-weather APIs, local anomaly-detection experiments and fallback data pipelines. It is a learning and demonstration project, not an operational mission-control system or a safety certification tool.
 
 ---
 
